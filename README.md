@@ -20,6 +20,23 @@
 
 Exotify reimagines the experience of listening on Android. Its seven distinct visual player themes share a single playback engine and queue, so you can change the appearance without changing the way your music plays. It is an independent GPL-3.0 fork of Mochy Music, with a redesigned identity and player experience by **Debangan Roy**.
 
+## Screenshots
+
+Actual screenshots captured directly from the Android v1.1.0 test build on an Android Studio virtual phone. The player uses a generated silent local test file, not a commercial recording or mockup.
+
+<table><tr><td align="center"><b>Porcelain</b></td><td align="center"><b>Sleeve</b></td><td align="center"><b>Obsidian</b></td><td align="center"><b>Cover Flow</b></td></tr>
+<tr><td><img src="screenshots/04-porcelain.png" alt="Porcelain player" width="180"></td><td><img src="screenshots/06-sleeve.png" alt="Sleeve player" width="180"></td><td><img src="screenshots/07-obsidian.png" alt="Obsidian player" width="180"></td><td><img src="screenshots/08-cover-flow.png" alt="Cover Flow player" width="180"></td></tr></table>
+
+<table><tr><td align="center"><b>Cassette</b></td><td align="center"><b>Lyric Orbit</b></td><td align="center"><b>Prism</b></td><td align="center"><b>Theme selector</b></td></tr>
+<tr><td><img src="screenshots/09-cassette.png" alt="Cassette player" width="180"></td><td><img src="screenshots/10-lyric-orbit.png" alt="Lyric Orbit player" width="180"></td><td><img src="screenshots/11-prism.png" alt="Prism player" width="180"></td><td><img src="screenshots/05-theme-selector.png" alt="Theme selector player" width="180"></td></tr></table>
+
+<details>
+<summary>Onboarding and local music library</summary>
+
+<table><tr><td align="center"><b>Welcome</b></td><td align="center"><b>Local import</b></td><td align="center"><b>Library</b></td></tr><tr><td><img src="screenshots/01-welcome.png" width="180" alt="Welcome screen"></td><td><img src="screenshots/02-local-import.png" width="180" alt="Successful local music import"></td><td><img src="screenshots/03-library.png" width="180" alt="Local library"></td></tr></table>
+
+</details>
+
 ## Player studio
 
 | Theme | Visual language |
@@ -49,7 +66,7 @@ The layouts include theme-specific track-change animations and a saved theme pre
 2. Download the [ARM64 v1.1.0 APK](https://github.com/deba12-tech/Expotify/releases/download/v1.1.0/Exotify-v1.1.0-arm64.apk).
 3. Verify its SHA-256 checksum in the release notes and install it on a supported Android device.
 
-The distributed artifact is a **debug test build**, not a Play Store release: ARM64 (arm64-v8a), Android 7.0+ (minimum API 24), version 1.1.0 (89), package `com.debangan.exotify.debug`. Allow installation from your chosen source only when you trust it. The exact manufacturer-specific controls and all playback integrations have not been independently verified. The APK launched in an Android Studio virtual phone; that is not a guarantee of compatibility or performance on every device.
+The distributed artifact is a **debug test build**, not a Play Store release: ARM64 (arm64-v8a), Android 7.0+ (minimum API 24), version 1.1.0 (89), package `com.debangan.exotify.debug`. Allow installation from your chosen source only when you trust it. The exact manufacturer-specific controls and all playback integrations have not been independently verified. The APK launched on an Android Studio virtual phone; local file import, playback, and all seven player layouts were verified there. This does not guarantee compatibility or performance on every physical device.
 
 ## Build from source
 

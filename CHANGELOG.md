@@ -17,6 +17,6 @@ Android test release.
 - Optional bundled audio effects use silence rather than redistributing upstream sound clips.
 
 ### Verification and known limitations
-- ARM64 debug APK built successfully; checksum verified and Android Studio emulator install/launch confirmed.
-- Full native playback, lock-screen behavior across Motorola/Samsung devices, and all optional providers are not yet verified.
+- ARM64 debug APK built successfully; checksum verified. Android Studio emulator install, onboarding, silent local-file import/playback and all seven player layouts confirmed.
+- Track transitions across a real music queue, lock-screen behavior across Motorola/Samsung devices, and all optional providers are not yet fully verified.
 - No custom music server or proprietary integration credentials are included.

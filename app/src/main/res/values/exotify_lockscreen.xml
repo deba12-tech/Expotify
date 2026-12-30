@@ -1,0 +1,4 @@
+<resources>
+    <string name="exotify_lock_card">Exotify compact</string>
+    <string name="exotify_lock_explainer">Choose Exotify compact for artwork, song details, progress, playback controls and available synchronized lyrics. On Motorola and Samsung, the native system media card remains available. The optional card needs the phone’s lock-screen and display-over-other-apps permissions. It never unlocks your device.</string>
+</resources>

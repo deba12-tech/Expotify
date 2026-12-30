@@ -11,7 +11,7 @@
 ![GPL 3](https://img.shields.io/badge/License-GPL--3.0-ff512f)
 ![Version](https://img.shields.io/badge/Build-v1.1.0-orange)
 
-[Download Android](https://github.com/deba12-tech/Expotify/releases) · [Report an issue](https://github.com/deba12-tech/Expotify/issues) · [Build from source](#build-from-source)
+[Download APK](https://github.com/deba12-tech/Expotify/releases/download/v1.1.0/Exotify-v1.1.0-arm64.apk) · [Report an issue](https://github.com/deba12-tech/Expotify/issues) · [Build from source](#build-from-source)
 </div>
 
 ---
@@ -46,7 +46,7 @@ The layouts include theme-specific track-change animations and a saved theme pre
 ## Install
 
 1. Open [Releases](https://github.com/deba12-tech/Expotify/releases).
-2. Download the ARM64 v1.1.0 APK when available.
+2. Download the [ARM64 v1.1.0 APK](https://github.com/deba12-tech/Expotify/releases/download/v1.1.0/Exotify-v1.1.0-arm64.apk).
 3. Verify its SHA-256 checksum in the release notes and install it on a supported Android device.
 
 The distributed artifact is a **debug test build**, not a Play Store release: ARM64 (arm64-v8a), Android 7.0+ (minimum API 24), version 1.1.0 (89), package `com.debangan.exotify.debug`. Allow installation from your chosen source only when you trust it. The exact manufacturer-specific controls and all playback integrations have not been independently verified. The APK launched in an Android Studio virtual phone; that is not a guarantee of compatibility or performance on every device.
